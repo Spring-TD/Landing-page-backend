@@ -11,18 +11,18 @@ export const SEED = { PAGES: [] as any[], POSTS: [] as any[], PLANS: [] as any[]
 const PAGES: { slug: string; title: string; description: string; sections: any[] }[] = [
   {
     slug: 'home',
-    title: 'Spring — Powering the Future of Mortgages in Africa',
+    title: 'Spring — Powering the Future of Financial Services in Africa',
     description:
       'Seamless, scalable, and accessible B2B infrastructure that delivers mortgage services into the hands of millions.',
     sections: [
       {
         type: 'hero',
         kicker: 'Fintech Infrastructure-as-a-Service',
-        heading: 'Powering the Future of Mortgages in Africa.',
+        heading: 'Powering the Future of Financial Services in Africa.',
         subheading:
-          'Seamless, scalable, and accessible. B2B infrastructure that delivers mortgage services into the hands of millions — faster, smarter, and without the red tape.',
-        cta: { label: 'Partner with Spring', href: '/contact' },
-        secondaryCta: { label: 'Explore the Platform', href: '/products' },
+          'Seamless, scalable, and accessible. B2B infrastructure that delivers financial services into the hands of millions — faster, smarter, and without the red tape.',
+        cta: { label: 'For Financial Institutions', href: '/contact' },
+        secondaryCta: { label: 'For Distributors', href: '/products' },
       },
       {
         type: 'stats',
@@ -77,7 +77,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           {
             icon: 'Building2',
             title: 'For Businesses',
-            text: 'Unlock new revenue streams by offering mortgages under your brand — without becoming a licensed institution.',
+            text: 'Unlock new revenue streams by offering mortgages, savings, loans, and commodities under your brand — without becoming a licensed institution.',
           },
           {
             icon: 'Landmark',
@@ -87,7 +87,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           {
             icon: 'Users',
             title: 'For Customers',
-            text: 'Access trusted, affordable mortgages where you already shop, bank, or worship — in a mobile-first experience.',
+            text: 'Access affordable financial products where you already shop, bank, or worship — in a mobile-first experience.',
           },
         ],
       },
@@ -108,7 +108,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           },
           {
             title: 'Discover on the User PWA',
-            text: 'End users discover, apply for, and manage the product through a white-labelled, mobile-first PWA branded to the distributing partner.',
+            text: 'End users discover, apply for, and manage the product through a white-labelled, mobile-first app branded to the distributing partner.',
           },
           {
             title: 'Settle with Trust',
@@ -130,7 +130,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
       },
       {
         type: 'cta',
-        heading: 'Power home ownership with us.',
+        heading: 'Power fintech distribution with us.',
         body: 'Real estate firms, banks, fintechs, cooperatives, churches, and NGOs — Spring takes care of the infrastructure. You focus on serving your customers.',
         cta: { label: 'Partner with Spring', href: '/contact' },
         secondaryCta: { label: 'See Pricing', href: '/pricing' },
@@ -141,14 +141,14 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
     slug: 'about',
     title: 'About Spring',
     description:
-      'Spring is a fintech infrastructure company transforming mortgage banking in Nigeria, in partnership with AG Mortgage Bank.',
+      'Spring is a fintech infrastructure company transforming financial services distribution in Nigeria, in partnership with AG Mortgage Bank, Charis MFB and Fortress Asset Management.',
     sections: [
       {
         type: 'hero',
         kicker: 'Who We Are',
-        heading: 'The infrastructure behind Africa’s mortgage revolution.',
+        heading: 'Behind Africa’s fintech revolution.',
         subheading:
-          'Spring is a fintech infrastructure company transforming mortgage banking in Nigeria. In partnership with AG Mortgage Bank, we provide the backbone that lets businesses, fintechs, and real estate firms embed mortgage services seamlessly.',
+          'Spring is a fintech infrastructure company transforming financial services distribution in Nigeria. In partnership with AG Mortgage Bank, Charis MFB and Fortress Asset Management, we provide the backbone that lets businesses, fintechs, and real estate firms embed financial products seamlessly.',
       },
       {
         type: 'split',
@@ -158,28 +158,28 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         items: [
           { title: 'Company', text: 'Spring TD Limited — Lagos, Nigeria' },
           { title: 'Sector', text: 'Financial Technology Infrastructure' },
-          { title: 'Licensing Partners', text: 'AG Mortgage Bank, Charis MFB, Fortress Capital' },
+          { title: 'Licensing Partners', text: 'AG Mortgage Bank, Charis MFB, Fortress Asset Management' },
           { title: 'Regulation', text: 'Operating on CBN-licensed partners’ regulatory backing' },
         ],
       },
       {
         type: 'quote',
         kicker: 'Our Mission',
-        heading: 'To unlock home ownership for millions.',
-        body: 'To unlock home ownership for millions by making mortgages accessible, fast, and part of everyday commerce — giving any institution the infrastructure to launch and scale financial products in weeks rather than years, while giving end users a single trusted, transparent, mobile-first experience.',
+        heading: 'To unlock financial services expansion and inclusion for millions.',
+        body: 'To unlock financial inclusion for millions by making mortgages, loans, savings, commodities and investments accessible, fast, and part of everyday commerce — giving any institution the infrastructure to launch and scale financial products in weeks rather than years, while giving end users a single trusted, transparent, mobile-first experience.',
       },
       {
         type: 'quote',
         kicker: 'Our Vision',
-        heading: 'The “Flutterwave for Mortgage”.',
-        body: 'To be the trusted infrastructure powering Africa’s mortgage revolution — the infrastructure layer that powers access to mortgage, credit, savings, investment, and commodity finance for every underserved individual and institution across Africa.',
+        heading: 'The “Shopify of financial products”.',
+        body: 'To be the trusted infrastructure powering Africa’s fintech revolution — the infrastructure layer that powers access to mortgage, credit, savings, investment, and commodity finance for every underserved individual and institution across Africa.',
       },
       {
         type: 'cards',
         kicker: 'Regulatory Foundation',
         heading: 'Licensed. Accountable. Transparent.',
         subheading:
-          'Spring operates on AG Mortgage Bank’s Central Bank of Nigeria banking license, alongside Charis MFB and Fortress Capital.',
+          'Spring partners with licensed MFBs and asset managers, including AG Mortgage Bank, Charis MFB and Fortress Asset Management.',
         items: [
           {
             icon: 'ShieldCheck',
@@ -200,12 +200,12 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
       },
       {
         type: 'cards',
-        kicker: 'Join the Mortgage Revolution',
-        heading: 'We’re building Africa’s most ambitious fintech for housing.',
+        kicker: 'Join the Fintech Revolution',
+        heading: 'We’re building Africa’s most ambitious fintech infrastructure for distribution.',
         subheading:
-          'If you’re passionate about fintech, housing, or scaling bold ideas, we want you. Send your CV to hr@spring.ng.',
+          'If you’re passionate about fintech product distribution or scaling bold ideas, we want you. Send your CV to hr@tryspring.io.',
         items: [
-          { icon: 'Code2', title: 'Full-stack Engineers', text: 'Build the rails that move mortgages across a continent.' },
+          { icon: 'Code2', title: 'Full-stack Engineers', text: 'Build the rails that move financial services across a continent.' },
           { icon: 'Compass', title: 'Product Managers', text: 'Shape the infrastructure experience for institutions and users.' },
           { icon: 'ShieldCheck', title: 'Compliance & Risk Officers', text: 'Keep every transaction on the right side of regulation.' },
           { icon: 'Handshake', title: 'Sales & Partnership Executives', text: 'Bring the next hundred partners onto the platform.' },
@@ -214,21 +214,21 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
       {
         type: 'cta',
         heading: 'Let’s build together.',
-        body: 'Partner with us. Ask questions. Together, we scale mortgages for millions.',
+        body: 'Partner with us. Ask questions. Together, we scale fintech for millions.',
         cta: { label: 'Contact Us', href: '/contact' },
       },
     ],
   },
   {
     slug: 'products',
-    title: 'Products — Mortgage Infrastructure-as-a-Service',
+    title: 'Products — Fintech Infrastructure-as-a-Service',
     description:
-      'White-label solutions, mortgage widgets, community platforms, and data-driven analytics — the MIaaS stack.',
+      'White-label solutions, fintech widgets, community platforms, and data-driven analytics — the FIAAS stack.',
     sections: [
       {
         type: 'hero',
         kicker: 'Mortgage Infrastructure-as-a-Service',
-        heading: 'The MIaaS stack, ready to embed.',
+        heading: 'The FIAAS stack, ready to embed.',
         subheading:
           'Three platform layers — Plata, the Spring Platform, and the white-labelled User PWA — take products from configuration to customers in weeks.',
       },
@@ -262,22 +262,22 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           {
             icon: 'Palette',
             title: 'White-label Solutions',
-            text: 'Offer mortgages under your own brand. Your customers never leave your experience.',
+            text: 'Offer financial products under your own brand. Your customers never leave your experience.',
           },
           {
             icon: 'Blocks',
-            title: 'Mortgage Widgets',
-            text: 'Embed plug-and-play mortgage calculators, eligibility checks, and onboarding flows into your app.',
+            title: 'Fintech Widgets',
+            text: 'Embed plug-and-play fintech products, eligibility checks, and onboarding flows into your app.',
           },
           {
             icon: 'Users',
             title: 'Community Platforms',
-            text: 'Give cooperatives, churches, and social groups the ability to create their own mortgage service hubs.',
+            text: 'Give cooperatives, churches, social groups and more the ability to create their own financial service hubs.',
           },
           {
             icon: 'BarChart3',
             title: 'Data-Driven Analytics',
-            text: 'Understand customers’ mortgage needs with real-time insights across your portfolio.',
+            text: 'Understand customers’ fintech needs with real-time insights across your portfolio.',
           },
         ],
       },
@@ -292,24 +292,24 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           },
           {
             title: 'Banks & Fintechs',
-            text: 'Add a mortgage button to your app — become a one-stop-shop for customer financial needs.',
+            text: 'Add a suite of financial products to your app — become a one-stop-shop for customer financial needs.',
           },
           {
             title: 'Churches & Cooperatives',
-            text: 'Provide mortgage access to members. Housing as a community benefit.',
+            text: 'Provide financial services access to members. Fintech as a community benefit.',
           },
           {
             title: 'Employers',
-            text: 'Offer housing as a benefit by embedding mortgage services into your HR or payroll systems.',
+            text: 'Offer housing or other financial products as a benefit by embedding financial services into your HR or payroll systems, or a dedicated internal app.',
           },
         ],
       },
       {
         type: 'cta',
-        heading: 'Launch your mortgage product in weeks.',
+        heading: 'Launch your fintech product in weeks.',
         body: 'Contact us — integration is fast, with setup starting at $1,500.',
-        cta: { label: 'Get Started', href: '/contact' },
-        secondaryCta: { label: 'See Pricing', href: '/pricing' },
+        cta: { label: 'For Financial Institutions', href: '/contact' },
+        secondaryCta: { label: 'For Distributors', href: '/pricing' },
       },
     ],
   },
@@ -428,7 +428,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
       {
         type: 'rich',
         heading: '1. Licensing & Compliance',
-        body: 'Mortgage processing on Spring is powered by AG Mortgage Bank for compliance and licensing, alongside Charis MFB and Fortress Capital — all Central Bank of Nigeria-licensed institutions.\n\nEvery account and every transaction on Spring’s infrastructure is legally held and owned by a licensed financial institution, which retains full legal ownership of the customer relationship and funds.',
+        body: 'Mortgage processing on Spring is powered by AG Mortgage Bank for compliance and licensing, alongside Charis MFB and Fortress Asset Management — all Central Bank of Nigeria-licensed institutions.\n\nEvery account and every transaction on Spring’s infrastructure is legally held and owned by a licensed financial institution, which retains full legal ownership of the customer relationship and funds.',
       },
       {
         type: 'rich',
@@ -546,13 +546,13 @@ const FAQS = [
   {
     question: 'Is Spring a bank?',
     answer:
-      'No. Spring is a fintech infrastructure provider. Mortgages are processed by licensed banks like AG Mortgage Bank, and every account is legally held and owned by a CBN-licensed financial institution.',
+      'No. Spring is a fintech infrastructure provider. Financial products are processed by licensed financial providers, and every account is legally held and owned by a CBN-licensed financial institution.',
     sortOrder: 1,
   },
   {
     question: 'Can individuals apply directly through Spring?',
     answer:
-      'No. You’ll access Spring-powered mortgages through our partner merchants, banks, and institutions — where you already shop, bank, or worship.',
+      'No. You’ll access Spring-powered products through our partner merchants, banks, and institutions — where you already shop, bank, or worship.',
     sortOrder: 2,
   },
   {
