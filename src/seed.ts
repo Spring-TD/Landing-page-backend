@@ -1,3 +1,4 @@
+// CMS content seed. Rows are only inserted when a table is empty.
 import { Injectable, OnApplicationBootstrap } from '@nestjs/common';
 import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';

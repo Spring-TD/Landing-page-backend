@@ -10,7 +10,7 @@
     "dev": "tsx watch src/main.ts"
   },
   "engines": {
-    "node": "20.x"
+    "node": "26.x"
   },
   "dependencies": {
     "@nestjs/common": "10.4.15",
