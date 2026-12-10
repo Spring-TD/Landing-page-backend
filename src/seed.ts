@@ -22,8 +22,8 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         heading: 'Powering the Future of Financial Services in Africa.',
         subheading:
           'Seamless, scalable, and accessible. B2B infrastructure that delivers financial services into the hands of millions — faster, smarter, and without the red tape.',
-        cta: { label: 'For Financial Institutions', href: '/contact' },
-        secondaryCta: { label: 'For Distributors', href: '/products' },
+        cta: { label: 'For Financial Institutions', href: 'https://dashboard.tryspring.io/signin' },
+        secondaryCta: { label: 'For Distributors', href: 'https://www.buildwithplatter.io/signin' },
       },
       {
         type: 'stats',
@@ -78,7 +78,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           {
             icon: 'Building2',
             title: 'For Businesses',
-            text: 'Unlock new revenue streams by offering mortgages, savings, loans, and commodities under your brand — without becoming a licensed institution.',
+            text: 'Unlock new revenue streams by offering mortgages, savings, loans, commodities to your brand — without becoming a licensed institution.',
           },
           {
             icon: 'Landmark',
@@ -149,7 +149,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         kicker: 'Who We Are',
         heading: 'Behind Africa’s fintech revolution.',
         subheading:
-          'Spring is a fintech infrastructure company transforming financial services distribution in Nigeria. In partnership with AG Mortgage Bank, Charis MFB and Fortress Asset Management, we provide the backbone that lets businesses, fintechs, and real estate firms embed financial products seamlessly.',
+          'Spring is a fintech infrastructure company transforming financial services distribution in Nigeria. In partnership with AG Mortgage Bank, Charis MFB, Fortress Asset Management, we provide the backbone that lets businesses, fintechs, and real estate firms embed financial products seamlessly.',
       },
       {
         type: 'split',
@@ -167,7 +167,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         type: 'quote',
         kicker: 'Our Mission',
         heading: 'To unlock financial services expansion and inclusion for millions.',
-        body: 'To unlock financial inclusion for millions by making mortgages, loans, savings, commodities and investments accessible, fast, and part of everyday commerce — giving any institution the infrastructure to launch and scale financial products in weeks rather than years, while giving end users a single trusted, transparent, mobile-first experience.',
+        body: 'To unlock financial inclusion for millions by making mortgages, loans, savings, commodities, investments accessible, fast, and part of everyday commerce — giving any institution the infrastructure to launch and scale financial products in weeks rather than years, while giving end users a single trusted, transparent, mobile-first experience.',
       },
       {
         type: 'quote',
@@ -180,7 +180,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         kicker: 'Regulatory Foundation',
         heading: 'Licensed. Accountable. Transparent.',
         subheading:
-          'Spring partners with licensed MFBs and asset managers, including AG Mortgage Bank, Charis MFB and Fortress Asset Management.',
+          'Spring partners with Licensed MFB’s and Asset Managers including: AG Mortgage Bank, alongside Charis MFB and Fortress Asset Management.',
         items: [
           {
             icon: 'ShieldCheck',
@@ -202,9 +202,9 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
       {
         type: 'cards',
         kicker: 'Join the Fintech Revolution',
-        heading: 'We’re building Africa’s most ambitious fintech infrastructure for distribution.',
+        heading: 'We’re building Africa’s most ambitious fintech infra for distribution.',
         subheading:
-          'If you’re passionate about fintech product distribution or scaling bold ideas, we want you. Send your CV to hr@tryspring.io.',
+          'If you’re passionate about fintech products distribution, or scaling bold ideas, we want you. Send your CV to hr@tryspring.io',
         items: [
           { icon: 'Code2', title: 'Full-stack Engineers', text: 'Build the rails that move financial services across a continent.' },
           { icon: 'Compass', title: 'Product Managers', text: 'Shape the infrastructure experience for institutions and users.' },
@@ -228,7 +228,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
     sections: [
       {
         type: 'hero',
-        kicker: 'Mortgage Infrastructure-as-a-Service',
+        kicker: 'Fintech Infrastructure-as-a-Service',
         heading: 'The FIAAS stack, ready to embed.',
         subheading:
           'Three platform layers — Plata, the Spring Platform, and the white-labelled User PWA — take products from configuration to customers in weeks.',
@@ -273,7 +273,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           {
             icon: 'Users',
             title: 'Community Platforms',
-            text: 'Give cooperatives, churches, social groups and more the ability to create their own financial service hubs.',
+            text: 'Give cooperatives, churches, and social groups etc the ability to create their own financial service hubs.',
           },
           {
             icon: 'BarChart3',
@@ -293,7 +293,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           },
           {
             title: 'Banks & Fintechs',
-            text: 'Add a suite of financial products to your app — become a one-stop-shop for customer financial needs.',
+            text: 'Add a suite of financial products button(s) to your app — become a one-stop-shop for customer financial needs.',
           },
           {
             title: 'Churches & Cooperatives',
@@ -301,7 +301,7 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
           },
           {
             title: 'Employers',
-            text: 'Offer housing or other financial products as a benefit by embedding financial services into your HR or payroll systems, or a dedicated internal app.',
+            text: 'Offer housing or other financial products as a benefit by embedding financial services into your HR or payroll systems or internal dedicated app.',
           },
         ],
       },
@@ -309,8 +309,8 @@ const PAGES: { slug: string; title: string; description: string; sections: any[]
         type: 'cta',
         heading: 'Launch your fintech product in weeks.',
         body: 'Contact us — integration is fast, with setup starting at $1,500.',
-        cta: { label: 'For Financial Institutions', href: '/contact' },
-        secondaryCta: { label: 'For Distributors', href: '/pricing' },
+        cta: { label: 'For Financial Institutions', href: 'https://dashboard.tryspring.io/signin' },
+        secondaryCta: { label: 'For Distributors', href: 'https://www.buildwithplatter.io/signin' },
       },
     ],
   },
